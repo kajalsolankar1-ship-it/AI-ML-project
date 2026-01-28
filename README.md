@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based Academic Answer Quality Evaluation System
 
 ## Description
@@ -61,3 +62,6 @@ Kajal Solankar
 2️⃣ Repository Link
 ## Repository Link
 [GitHub Repository](https://github.com/your-username/AI-Based-Academic-Answer-Quality-Evaluation-System)
+=======
+# AI-ML-project
+My AI and Machine Learning project with Python
