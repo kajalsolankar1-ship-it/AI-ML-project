@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Answer Evaluation System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>AI-Based Academic Answer Evaluation</h1>
+
+    <form method="POST">
+        <label>Model Answer:</label><br>
+        <textarea name="model_answer" rows="4" cols="50" required></textarea><br><br>
+
+        <label>Student Answer:</label><br>
+        <textarea name="student_answer" rows="4" cols="50" required></textarea><br><br>
+
+        <button type="submit">Evaluate</button>
+    </form>
+
+    {% if result %}
+        <h2>Evaluation Result:</h2>
+        <p><strong>Evaluation:</strong> {{ result.evaluation }}</p>
+        <p><strong>Similarity Score:</strong> {{ result.similarity }}</p>
+        <p><strong>Keyword Coverage:</strong> {{ result.coverage }}</p>
+        <p><strong>Missing Keywords:</strong> {{ result.missing_keywords }}</p>
+    {% endif %}
+</body>
+</html>
